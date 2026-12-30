@@ -9,6 +9,12 @@
 <body>
   <main class="container">
     <h1>JSON Log Formatter</h1>
+    <div>
+      <button id="filter-info">INFO</button>
+      <button id="filter-warn">WARN</button>
+      <button id="filter-error">ERROR</button>
+    </div>
+    <input type="text" id="search-input" placeholder="Search..." />
     <textarea id="json-input" placeholder="Paste JSONL here..."></textarea>
     <button id="parse-button">Parse</button>
     <div id="output"></div>
