@@ -10,3 +10,12 @@ In-memory token bucket rate limiter with burst capacity, JSON report output, and
 ## Running Tests
 To run the tests, use:
 `pytest`
+
+## Usage
+To run the CLI, use:
+`python main.py`
+
+### Flags
+- `--ping`: Quick health check.
+- `--demo`: Run demo mode.
+- `--simulate`: Simulate traffic and output JSON summary.
